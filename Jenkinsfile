@@ -5,7 +5,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git branch: 'master',
+                git branch: 'main',
                 url: 'https://github.com/70148200-AroojFatima/project_1.git'
             }
         }
